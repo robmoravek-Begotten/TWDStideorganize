@@ -1,0 +1,44 @@
+{
+  "cz": {
+    "add_names": "Přidat hráče",
+    "backup": "Záloha",
+    "help_btn": "Nápověda",
+    "columns_label": "Počet HELL:",
+    "lang": "Jazyk:",
+    "sort_by_name": "Dle jména",
+    "sort_by_activity": "Dle aktivity",
+    "rename": "Přejmenovat",
+    "move": "Přesunout do",
+    "delete": "Smazat",
+    "cannot_reduce_levels": "Ve sloupci {lvl} jsou hráči, nelze snížit počet HELL pod {lvl}!\nNejdřív odeber hráče z vyšších sloupců.",
+    "help": "Jak používat program:\n\n- Přidání hráčů: Klikněte na tlačítko 'Přidat hráče' a zadejte jména hráčů, jedno jméno na řádek.\n- Hráče můžete přesouvat mezi sloupci HELL přetažením (drag & drop) nebo pomocí kontextového menu (pravé tlačítko).\n- Změna hodnocení hráče: Poklepáním na jméno hráče otevřete dialog pro změnu hodnocení (1 až 5).\n- Počet sloupců HELL nastavíte pomocí rozbalovacího seznamu. Nelze snížit počet pod sloupec, kde jsou hráči.\n- Export: Uloží aktuální seznam hráčů do Excel (.xlsx).\n- Záloha: Uloží konfiguraci do souboru.\n- Jazyk lze měnit v pravém horním rohu.\n\nSloupce HELL jsou očíslovány sestupně od HELL 8 dolů (např. HELL 8, HELL 7, ...)."
+  },
+  "en": {
+    "add_names": "Add Players",
+    "backup": "Backup",
+    "help_btn": "Help",
+    "columns_label": "Number of HELL:",
+    "lang": "Language:",
+    "sort_by_name": "By Name",
+    "sort_by_activity": "By Activity",
+    "rename": "Rename",
+    "move": "Move to",
+    "delete": "Delete",
+    "cannot_reduce_levels": "There are players in column {lvl}, you cannot reduce HELL count below {lvl}!\nPlease remove players from higher levels first.",
+    "help": "How to use the program:\n\n- Add players: Click 'Add Players' button and enter player names, one per line.\n- You can move players between HELL columns by drag & drop or via context menu (right-click).\n- Change player rating: Double-click a player name to open the rating dialog (1 to 5).\n- Set the number of HELL columns via the dropdown. You cannot reduce below a column that has players.\n- Export: Saves the current player list to Excel (.xlsx).\n- Backup: Saves the configuration to a file.\n- Language can be changed in the top right corner.\n\nHELL columns are numbered descending from HELL 8 down (e.g., HELL 8, HELL 7, ...)."
+  },
+  "pt": {
+    "add_names": "Adicionar Jogadores",
+    "backup": "Backup",
+    "help_btn": "Ajuda",
+    "columns_label": "Número de HELL:",
+    "lang": "Idioma:",
+    "sort_by_name": "Por Nome",
+    "sort_by_activity": "Por Atividade",
+    "rename": "Renomear",
+    "move": "Mover para",
+    "delete": "Excluir",
+    "cannot_reduce_levels": "Existem jogadores na coluna {lvl}, você não pode reduzir o número de HELL abaixo de {lvl}!\nPor favor, remova os jogadores dos níveis superiores primeiro.",
+    "help": "Como usar o programa:\n\n- Adicionar jogadores: Clique no botão 'Adicionar Jogadores' e insira nomes de jogadores, um por linha.\n- Você pode mover jogadores entre as colunas HELL arrastando (drag & drop) ou pelo menu de contexto (clique direito).\n- Alterar a classificação do jogador: Clique duas vezes no nome do jogador para abrir o diálogo de classificação (1 a 5).\n- Defina o número de colunas HELL através do menu suspenso. Você não pode reduzir abaixo de uma coluna que tenha jogadores.\n- Exportar: Salva a lista atual de jogadores em Excel (.xlsx).\n- Backup: Salva a configuração em um arquivo.\n- O idioma pode ser alterado no canto superior direito.\n\nAs colunas HELL são numeradas em ordem decrescente de HELL 8 para baixo (exemplo: HELL 8, HELL 7, ...)."
+  }
+}
